@@ -6,6 +6,7 @@ use App\Http\Controllers\Api\AuthController;
 use App\Http\Controllers\Api\AcademyController;
 use App\Http\Controllers\Api\CourseController;
 
+
 Route::post('/register', [AuthController::class, 'register']);
 Route::post('/login', [AuthController::class, 'login']);
 
@@ -16,5 +17,6 @@ Route::middleware('auth:sanctum')->group(function () {
     Route::apiResource('academies', AcademyController::class);
 
     Route::apiResource('courses', CourseController::class);
+
 
 });
