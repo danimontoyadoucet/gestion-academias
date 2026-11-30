@@ -72,4 +72,9 @@ class AcademyController extends Controller
             'message' => 'Academia eliminada correctamente',
         ], 200);
     }
+
+    public function courses(Academy $academy)
+{
+    return response()->json($academy->courses, 200);
+}
 }

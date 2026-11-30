@@ -9,6 +9,7 @@ use App\Http\Controllers\Api\CourseController;
 
 Route::post('/register', [AuthController::class, 'register']);
 Route::post('/login', [AuthController::class, 'login']);
+Route::get('/academy/{academy}/courses', [AcademyController::class, 'courses']);
 
 Route::middleware('auth:sanctum')->group(function () {
 
